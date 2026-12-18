@@ -1,0 +1,15 @@
+Foto asli komponen (opsional). Nama file = ID komponen, format webp / png / jpg, latar transparan.
+Ukuran foto dibaca otomatis, jadi tidak perlu dipotong persis; cukup potong rapat ke bentuk komponennya.
+
+Sudah ada foto:  i5-12400f.webp   psu-550.webp   ddr4-8.webp   ddr4-16.webp
+
+Belum ada foto (masih ilustrasi bawaan):
+  i3-12100  r5-7600  r5-5600
+  cool-intel  cool-amd
+  ddr5-16  ddr5-32
+  hdd-1tb  ssd-sata  ssd-nvme
+  gtx-1650  rtx-4060
+  psu-300  psu-450  psu-750
+  (gpu-none tetap ilustrasi: itu ikon port output iGPU, bukan benda)
+
+Gunakan foto milik sendiri atau berlisensi bebas.
